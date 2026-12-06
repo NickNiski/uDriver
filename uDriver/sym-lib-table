@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "uDriver")(type "KiCad")(uri "${KIPRJMOD}/uDriver.kicad_sym")(options "")(descr ""))
+)

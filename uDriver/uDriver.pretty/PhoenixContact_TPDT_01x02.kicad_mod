@@ -1,0 +1,195 @@
+(footprint "PhoenixContact_TPDT_01x02"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.3 1.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2730140e-a738-4459-a362-80e6e5fb505d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "PhoenixContact_TPDT_01x02"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "75d449f1-5bb4-4b60-99f7-8c18e51c8cab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "686572df-850d-4d59-9588-eecc7f37a138")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5fc5c35a-38a8-443e-a2df-f0dd47b5a997")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.1 -0.9)
+		(end -1.15 -0.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d7d478da-97a9-4520-b2a2-d030a708bfc9")
+	)
+	(fp_line
+		(start -3.1 17.4)
+		(end -3.1 -0.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "84fee412-bf55-4c57-a5be-4361b1325de8")
+	)
+	(fp_line
+		(start 1.15 -0.9)
+		(end 3.9 -0.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "21992d50-04f2-421d-8733-242a0f1c6ecb")
+	)
+	(fp_line
+		(start 6.25 -0.9)
+		(end 8.15 -0.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9b82e579-2787-453e-828f-e7da32e0dcc5")
+	)
+	(fp_line
+		(start 8.15 -0.9)
+		(end 8.15 17.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "26eb635f-f20b-4020-9d53-1bf1cb69d7c1")
+	)
+	(fp_line
+		(start 8.15 17.4)
+		(end -3.1 17.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "28820aec-bacc-48d2-809e-25034e405446")
+	)
+	(fp_rect
+		(start -3.25 -1.5)
+		(end 8.3 17.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2f114043-9880-4765-ab18-b578665e604d")
+	)
+	(fp_rect
+		(start -2.94 -0.75)
+		(end 8.02 17.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3dfc619a-9ea1-4b30-a87b-20a16e551a97")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9c54854c-96d4-471a-8901-4736b6fc7ecc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2.8 2.8)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "49576be6-c718-4b97-9ad8-0146a6cee061")
+	)
+	(pad "1" thru_hole circle
+		(at 0 8.7)
+		(size 2.8 2.8)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "76fa630d-8e09-4599-80dd-335127ce58ba")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 2.8 2.8)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b49d317b-8ed1-42b5-ae1b-a18eac8abc23")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 8.7)
+		(size 2.8 2.8)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fd260b39-2160-4f2a-ad3d-ac883e0c1191")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_Phoenix_SPT.3dshapes/PhoenixContact_SPT_2.5_2-H-5.0-EX_1x02_P5.0mm_Horizontal.step"
+		(offset
+			(xyz 7 -10.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 180)
+		)
+	)
+)

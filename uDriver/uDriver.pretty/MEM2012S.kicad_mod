@@ -1,0 +1,243 @@
+(footprint "MEM2012S"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -1.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d7b71771-1561-481b-9684-e3474a67bdb9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MEM2012S"
+		(at 0 1.8 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "31e10b68-dd72-45c4-980e-a44acbfc2a6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9252256f-4c38-4c8a-a8bf-7e60cf5679d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7dd974f1-8850-4e6f-bcfc-04384f14f993")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.1 -0.7)
+		(end -0.3 -0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "790f8057-3b0d-4439-9950-0b8d79ec1ff6")
+	)
+	(fp_line
+		(start -1.1 -0.6)
+		(end -1.1 -0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "73486830-9999-4520-9a99-3d20ff7dad35")
+	)
+	(fp_line
+		(start -1.1 0.7)
+		(end -1.1 0.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "eaf1cbc3-7502-4ffb-94ca-cc6ac5120695")
+	)
+	(fp_line
+		(start -0.3 0.7)
+		(end -1.1 0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e95cd4fb-39a8-4e71-98a8-76ffe10c6061")
+	)
+	(fp_line
+		(start 0.3 -0.7)
+		(end 1.1 -0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a70eff8d-0c64-4c20-9023-f51a9f926904")
+	)
+	(fp_line
+		(start 1.1 -0.7)
+		(end 1.1 -0.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5c55a501-7e7f-4b08-81de-b446bafdec6f")
+	)
+	(fp_line
+		(start 1.1 0.6)
+		(end 1.1 0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e78cafd6-63fc-4fe5-835a-73d3cc694f74")
+	)
+	(fp_line
+		(start 1.1 0.7)
+		(end 0.3 0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1194c237-0531-4b40-8ddb-4e106fadc506")
+	)
+	(fp_rect
+		(start -1.5 -1)
+		(end 1.5 1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2efb2b83-3066-41b6-99ac-a9e43abbfccc")
+	)
+	(fp_rect
+		(start -1 -0.6)
+		(end 1 0.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6571f183-3479-4645-a9dc-df488ac9e9d4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 3.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a4690305-bcf7-4978-8d32-dac4e12818fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at -1.1 0)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_rect
+				(start -0.4 -0.5)
+				(end -0.2 0.5)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy 0.3 -0.5) (xy 0.4 0) (xy 0.3 0.5) (xy 0.2 0.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "01795a05-6d0b-4f61-be41-0b6c6626dcd9")
+	)
+	(pad "2" smd roundrect
+		(at 0 0)
+		(size 0.4 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(thermal_bridge_angle 45)
+		(uuid "adeb5d17-d605-4595-b619-2c3d2123f3ae")
+	)
+	(pad "3" smd custom
+		(at 1.1 0 180)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_rect
+				(start -0.4 -0.5)
+				(end -0.2 0.5)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy 0.3 -0.5) (xy 0.4 0) (xy 0.3 0.5) (xy 0.2 0.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "958f857d-ad73-4b9a-bbbb-898aa6731bc6")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Filter.3dshapes/Filter_Mini-Circuits_FV1206.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 0.625 0.75 0.7)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

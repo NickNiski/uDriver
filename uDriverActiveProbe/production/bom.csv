@@ -1,0 +1,11 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C2",0603,2,10uF,GRM155R60J106ME05D
+C3,0402,1,0.1uF,
+"D1, D2",D_SOD-882D,2,D_Small,1N4148WL2-TP
+J1,Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal,1,Conn_01x02_MountingPin,0532610271
+J2,U.FL_Hirose_U.FL-R-SMT-1_Vertical,1,Conn_Coaxial_Small,2337019-1
+J3,SolderWire-0.1sqmm_1x02_P3.6mm_D0.4mm_OD1mm_Relief,1,Conn_01x02,
+R1,0402,1,10K,
+R2,0402,1,9.09M,
+R3,0402,1,1M,
+U1,TSOT-23-6,1,LMH6611,

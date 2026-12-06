@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "uDriver")(type "KiCad")(uri "${KIPRJMOD}/uDriver.pretty")(options "")(descr ""))
+  (lib (name "ResoDriver")(type "KiCad")(uri "/home/nick-niski/Desktop/Deckuments/ResoDriver/ResoDriver.pretty")(options "")(descr ""))
+)

@@ -1,0 +1,146 @@
+(footprint "CM5441Z101B-10"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -6.005 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a1cbbc71-57fc-44f4-b837-63d3c5f4936a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CM5441Z101B-10"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9409493a-38ab-45e8-9b8e-899b554b83dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d0e68af4-286b-46e4-a2fe-82dde487379f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ecac4e01-2fc4-4026-b8ad-9ed2138c5036")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -6.94 -5.305)
+		(end 6.96 5.295)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "8485437d-9791-42d7-ac1c-3b91e5feacf5")
+	)
+	(fp_rect
+		(start -7.04 -5.405)
+		(end 7.06 5.395)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f5290da7-c84a-42ac-b975-dec8d69a473e")
+	)
+	(fp_rect
+		(start -6.86 -5.205)
+		(end 6.86 5.205)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0eebca08-5bea-46a2-9649-8142070ca61e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "51d4ce76-5c49-4e0c-b6be-72fe8e00f377")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at -3.175 2.64)
+		(size 4.32 2.29)
+		(drill oval 3.56 1.52)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ef948845-e516-4ad2-b590-c1cbdcc84174")
+	)
+	(pad "2" thru_hole oval
+		(at -3.175 -2.64)
+		(size 4.32 2.29)
+		(drill oval 3.56 1.52)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "95e89a97-6e08-42c6-a15a-4376bae6a216")
+	)
+	(pad "3" thru_hole oval
+		(at 3.175 2.64)
+		(size 4.32 2.29)
+		(drill oval 3.56 1.52)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "598d1b02-0810-4e0a-8b89-d3f837d4da5b")
+	)
+	(pad "4" thru_hole oval
+		(at 3.175 -2.64)
+		(size 4.32 2.29)
+		(drill oval 3.56 1.52)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "40774dab-4470-41dc-9df9-872738e4aaf9")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Transformer_THT.3dshapes/Transformer_NF_ETAL_1-1_P1200.step"
+		(offset
+			(xyz 4.9 2.2 0)
+		)
+		(scale
+			(xyz 0.7622 0.5783 0.8349)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
