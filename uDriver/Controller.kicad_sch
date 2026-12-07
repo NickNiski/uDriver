@@ -1620,6 +1620,12 @@
 		(uuid "54575b34-d74c-4665-b939-aed152a1f6d9")
 	)
 	(junction
+		(at 133.35 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60743732-a6ad-473a-9451-efacf215bbab")
+	)
+	(junction
 		(at 207.01 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1785,6 +1791,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 148.59) (xy 133.35 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21dd71a8-5eb5-4a83-a801-ea485e812041")
+	)
+	(wire
+		(pts
 			(xy 189.23 99.06) (xy 207.01 99.06)
 		)
 		(stroke
@@ -1802,16 +1818,6 @@
 			(type default)
 		)
 		(uuid "257d9835-cadd-4b05-b6b0-45426d15a93f")
-	)
-	(wire
-		(pts
-			(xy 151.13 115.57) (xy 151.13 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26117552-ecc7-45d5-9a64-164838778300")
 	)
 	(wire
 		(pts
@@ -1845,7 +1851,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 138.43) (xy 160.02 138.43)
+			(xy 92.71 138.43) (xy 133.35 138.43)
 		)
 		(stroke
 			(width 0)
@@ -1892,6 +1898,16 @@
 			(type default)
 		)
 		(uuid "3cf8a026-32aa-4fec-8de9-51be3b512342")
+	)
+	(wire
+		(pts
+			(xy 133.35 138.43) (xy 160.02 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e3c7f8b-495c-44f8-80c9-83e15b31510a")
 	)
 	(wire
 		(pts
@@ -2025,7 +2041,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 115.57) (xy 151.13 115.57)
+			(xy 143.51 115.57) (xy 144.78 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2185,6 +2201,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 148.59) (xy 133.35 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c8f981d-8ed7-4b58-b5e6-372ad4d3a3f3")
+	)
+	(wire
+		(pts
 			(xy 156.21 73.66) (xy 162.56 73.66)
 		)
 		(stroke
@@ -2195,7 +2221,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 143.51) (xy 172.72 143.51)
+			(xy 154.94 143.51) (xy 172.72 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2685,6 +2711,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 115.57) (xy 144.78 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcf1362e-3013-4c20-941a-9b7cccef1284")
+	)
+	(wire
+		(pts
 			(xy 189.23 93.98) (xy 196.85 93.98)
 		)
 		(stroke
@@ -2772,6 +2808,16 @@
 			(justify right bottom)
 		)
 		(uuid "5d62e816-fb29-4e86-b3f4-a60ebabb3d63")
+	)
+	(label "3V3"
+		(at 138.43 143.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5fd65d76-965d-4ffc-aab5-d665acc6a780")
 	)
 	(label "DN"
 		(at 195.58 99.06 180)
@@ -2912,6 +2958,16 @@
 			(justify right bottom)
 		)
 		(uuid "9615d25d-cf17-41a5-89c3-a03a504bea7f")
+	)
+	(label "GND"
+		(at 153.67 151.13 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9e1c4de9-cbd8-4c86-b5bf-6c45e6a83296")
 	)
 	(label "3V3"
 		(at 190.5 127 0)
@@ -4814,6 +4870,98 @@
 			(project "uDriver"
 				(path "/d51059b0-7552-4ab9-affa-f01e060fb3a9/ca779f0b-04f2-4ced-8992-9f2747ccad94"
 					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 138.43 140.97)
+		(size 16.51 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "cd77bc75-f6ad-479e-b14f-59aa8ea3dda0")
+		(property "Sheetname" "SCL Scheduler"
+			(at 138.43 140.2584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SCL.kicad_sch"
+			(at 138.43 151.7146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CLK_IN" input
+			(at 138.43 148.59 180)
+			(uuid "a3f60967-3f0b-485f-8c05-d4991d1adede")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN_IN" input
+			(at 144.78 140.97 90)
+			(uuid "d80bac60-54cf-4d06-8991-83f9da51f12c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN_OUT" output
+			(at 154.94 143.51 0)
+			(uuid "0624cbd3-7cfa-4637-a038-b9322f67a3dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3" passive
+			(at 138.43 143.51 180)
+			(uuid "858662bf-ec02-41e9-9a4f-b1ba079b8292")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" passive
+			(at 153.67 151.13 270)
+			(uuid "8f9ef7f5-e88b-4f1e-890d-51160966bd3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "uDriver"
+				(path "/d51059b0-7552-4ab9-affa-f01e060fb3a9/ca779f0b-04f2-4ced-8992-9f2747ccad94"
+					(page "18")
 				)
 			)
 		)
